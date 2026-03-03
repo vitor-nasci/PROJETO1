@@ -9,4 +9,4 @@ Alunos: Gustavo Sabino, Marcelo Silva e Vitor nascimento.
 1. Clone o repositório.
 2. No terminal, acesse a pasta do projeto.
 3. Execute:
-   py app.py
+   py main.py
